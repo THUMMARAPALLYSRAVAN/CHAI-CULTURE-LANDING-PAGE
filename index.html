@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Chai Culture - Brew the Royal Tradition</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;600;700&family=Lora:wght@400;500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+    <!-- Navigation Bar -->
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-section">
+                <svg class="logo-icon" viewBox="0 0 100 100" xmlns="http://www.w3.org/2000/svg">
+                    <circle cx="50" cy="50" r="45" fill="none" stroke="#D4AF37" stroke-width="2"/>
+                    <path d="M 50 20 Q 65 35 65 50 Q 65 65 50 70 Q 35 65 35 50 Q 35 35 50 20" fill="#D4AF37" opacity="0.8"/>
+                    <circle cx="50" cy="50" r="8" fill="#8B4513"/>
+                </svg>
+                <span class="brand-name">Chai Culture</span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero">
+        <div class="hero-background">
+            <div class="decorative-pattern"></div>
+        </div>
+
+        <div class="hero-content">
+            <!-- Logo -->
+            <div class="hero-logo">
+                <svg viewBox="0 0 150 150" xmlns="http://www.w3.org/2000/svg">
+                    <!-- Teacup shape -->
+                    <path d="M 40 50 L 45 100 Q 45 120 75 125 Q 105 120 105 100 L 110 50 Z" fill="none" stroke="#D4AF37" stroke-width="2"/>
+                    <!-- Cup handle -->
+                    <path d="M 110 60 Q 135 60 135 85 Q 135 110 110 110" fill="none" stroke="#D4AF37" stroke-width="2"/>
+                    <!-- Steam wisps -->
+                    <path d="M 55 40 Q 50 20 60 10" fill="none" stroke="#C9A961" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+                    <path d="M 75 35 Q 75 10 85 5" fill="none" stroke="#C9A961" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+                    <path d="M 95 40 Q 105 15 110 5" fill="none" stroke="#C9A961" stroke-width="2" opacity="0.6" stroke-linecap="round"/>
+                    <!-- Inner tea design -->
+                    <circle cx="75" cy="85" r="25" fill="#8B4513" opacity="0.3"/>
+                </svg>
+            </div>
+
+            <!-- Main Heading -->
+            <h1 class="tagline">
+                Brew the Royal Tradition
+            </h1>
+
+            <!-- Brand Description -->
+            <p class="brand-description">
+                Experience the timeless art of Indian chai. Our premium instant chai premix, 
+                inspired by royal Indian households, brings authenticity, warmth, and elegance 
+                to every cup. A heritage blend crafted for the modern connoisseur.
+            </p>
+
+            <!-- Launching Soon Badge -->
+            <div class="launching-soon">
+                <span class="badge-text">Coming Soon</span>
+            </div>
+
+            <!-- Email Signup Form -->
+            <form class="email-signup" id="emailForm">
+                <div class="input-wrapper">
+                    <input 
+                        type="email" 
+                        placeholder="Enter your email" 
+                        class="email-input" 
+                        id="emailInput"
+                        required
+                    >
+                    <button type="submit" class="signup-btn">
+                        Notify Me
+                    </button>
+                </div>
+                <p class="form-message" id="formMessage"></p>
+            </form>
+
+            <!-- Social Icons -->
+            <div class="social-links">
+                <a href="#" class="social-icon" title="Instagram">
+                    <i class="fab fa-instagram"></i>
+                </a>
+                <a href="#" class="social-icon" title="Facebook">
+                    <i class="fab fa-facebook-f"></i>
+                </a>
+                <a href="#" class="social-icon" title="Twitter">
+                    <i class="fab fa-twitter"></i>
+                </a>
+                <a href="#" class="social-icon" title="LinkedIn">
+                    <i class="fab fa-linkedin-in"></i>
+                </a>
+            </div>
+        </div>
+
+        <!-- Scroll Indicator -->
+        <div class="scroll-indicator">
+            <span>Scroll to explore</span>
+            <div class="scroll-arrow">
+                <i class="fas fa-chevron-down"></i>
+            </div>
+        </div>
+    </header>
+
+    <!-- Features Section -->
+    <section class="features">
+        <div class="features-container">
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-crown"></i>
+                </div>
+                <h3>Royal Heritage</h3>
+                <p>Inspired by the chai traditions of Indian royal households, passed down through generations.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-leaf"></i>
+                </div>
+                <h3>Premium Blend</h3>
+                <p>Carefully selected spices and authentic ingredients for an unparalleled chai experience.</p>
+            </div>
+
+            <div class="feature-card">
+                <div class="feature-icon">
+                    <i class="fas fa-heart"></i>
+                </div>
+                <h3>Crafted with Love</h3>
+                <p>Every blend is prepared with passion, bringing warmth and comfort to your home.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <p>&copy; 2026 Chai Culture. All rights reserved. | Brewing Royal Traditions</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
